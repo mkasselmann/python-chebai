@@ -1,5 +1,95 @@
 class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
 init_args:
   reader_kwargs:
-    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_8_4/tokens.txt"
-    trie_path: "chebai/preprocessing/bin/trie_chebi_8_4.pkl"
+    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_10_4/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/trie_chebi_10_4.pkl"
+---
+class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
+init_args:
+  reader_kwargs:
+    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_10_10/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/trie_chebi_10_10.pkl"
+---
+class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
+init_args:
+  reader_kwargs:
+    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_10_20/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/trie_chebi_10_20.pkl"
+---
+class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
+init_args:
+  reader_kwargs:
+    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_10_50/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/trie_chebi_10_50.pkl"
+---
+class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
+init_args:
+  reader_kwargs:
+    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_15_4/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/trie_chebi_15_4.pkl"
+---
+class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
+init_args:
+  reader_kwargs:
+    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_15_10/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/trie_chebi_15_10.pkl"
+---
+class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
+init_args:
+  reader_kwargs:
+    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_15_20/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/trie_chebi_15_20.pkl"
+---
+class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
+init_args:
+  reader_kwargs:
+    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_15_50/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/trie_chebi_15_50.pkl"
+---
+class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
+init_args:
+  reader_kwargs:
+    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_20_4/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/trie_chebi_20_4.pkl"
+---
+class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
+init_args:
+  reader_kwargs:
+    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_20_10/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/trie_chebi_20_10.pkl"
+---
+class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
+init_args:
+  reader_kwargs:
+    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_20_20/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/trie_chebi_20_20.pkl"
+---
+class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
+init_args:
+  reader_kwargs:
+    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_20_50/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/trie_chebi_20_50.pkl"
+---
+class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
+init_args:
+  reader_kwargs:
+    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_25_4/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/trie_chebi_25_4.pkl"
+---
+class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
+init_args:
+  reader_kwargs:
+    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_25_10/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/trie_chebi_25_10.pkl"
+---
+class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
+init_args:
+  reader_kwargs:
+    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_25_20/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/trie_chebi_25_20.pkl"
+---
+class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
+init_args:
+  reader_kwargs:
+    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_25_50/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/trie_chebi_25_50.pkl"
