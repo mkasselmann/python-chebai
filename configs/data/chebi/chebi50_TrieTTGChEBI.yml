@@ -1,5 +1,23 @@
 class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieTTGChEBI
 init_args:
   reader_kwargs:
-    token_path: "chebai/preprocessing/bin/smiles_ttg_chebi_K8_F4_H2p0/tokens.txt"
-    trie_path: "chebai/preprocessing/bin/ttg_chebi_K8_F4_H2p0.pkl"
+    token_path: "chebai/preprocessing/bin/smiles_ttg_chebi_K10_F3000_H1p0/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/ttg_chebi_K10_F3000_H1p0.pkl"
+---
+class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieTTGChEBI
+init_args:
+  reader_kwargs:
+    token_path: "chebai/preprocessing/bin/smiles_ttg_chebi_K10_F3000_H3p0/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/ttg_chebi_K10_F3000_H3p0.pkl"
+---
+class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieTTGChEBI
+init_args:
+  reader_kwargs:
+    token_path: "chebai/preprocessing/bin/smiles_ttg_chebi_K10_F3000_H10p0/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/ttg_chebi_K10_F3000_H10p0.pkl"
+---
+class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieTTGChEBI
+init_args:
+  reader_kwargs:
+    token_path: "chebai/preprocessing/bin/smiles_ttg_chebi_K10_F3000_H20p0/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/ttg_chebi_K10_F3000_H20p0.pkl"

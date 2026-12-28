@@ -1,47 +1,11 @@
 class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
 init_args:
   reader_kwargs:
-    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_10_3000/tokens.txt"
-    trie_path: "chebai/preprocessing/bin/trie_chebi_10_3000.pkl"
+    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_10_100000/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/trie_chebi_10_100000.pkl"
 ---
 class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
 init_args:
   reader_kwargs:
-    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_10_5000/tokens.txt"
-    trie_path: "chebai/preprocessing/bin/trie_chebi_10_5000.pkl"
----
-class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
-init_args:
-  reader_kwargs:
-    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_10_10000/tokens.txt"
-    trie_path: "chebai/preprocessing/bin/trie_chebi_10_10000.pkl"
----
-class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
-init_args:
-  reader_kwargs:
-    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_10_20000/tokens.txt"
-    trie_path: "chebai/preprocessing/bin/trie_chebi_10_20000.pkl"
----
-class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
-init_args:
-  reader_kwargs:
-    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_25_3000/tokens.txt"
-    trie_path: "chebai/preprocessing/bin/trie_chebi_25_3000.pkl"
----
-class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
-init_args:
-  reader_kwargs:
-    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_25_5000/tokens.txt"
-    trie_path: "chebai/preprocessing/bin/trie_chebi_25_5000.pkl"
----
-class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
-init_args:
-  reader_kwargs:
-    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_25_10000/tokens.txt"
-    trie_path: "chebai/preprocessing/bin/trie_chebi_25_10000.pkl"
----
-class_path: chebai.preprocessing.datasets.chebi.ChEBIOver50TrieChEBI
-init_args:
-  reader_kwargs:
-    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_25_20000/tokens.txt"
-    trie_path: "chebai/preprocessing/bin/trie_chebi_25_20000.pkl"
+    token_path: "chebai/preprocessing/bin/smiles_trie_chebi_25_100000/tokens.txt"
+    trie_path: "chebai/preprocessing/bin/trie_chebi_25_100000.pkl"
